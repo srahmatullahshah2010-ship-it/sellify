@@ -1,0 +1,6 @@
+{
+  "name": "SELLIFY",
+  "description": "Your Business. Your Store. Your Freedom. Complete multi-tenant e-commerce SaaS platform with PIN security, SELLIFY PRO activation, storefronts, and real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
